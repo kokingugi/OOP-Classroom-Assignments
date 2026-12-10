@@ -26,8 +26,11 @@ public class Main {
             +account2.getAccountHolder());
 
         //Deposit
+        System.out.println("\nDEPOSIT");
+        account1.deposit(5000.0);
+
         System.out.println("\nWITHDRAWAL");
-        account1.withdraw(1000);
+        account1.withdraw(1000.0);
 
         //Invalid transactions
         System.out.println("\nINVALID TRANSACTIONS");

@@ -92,7 +92,7 @@ public void deposit(double amount){
 
     balance += amount;
 
-    System.outprintln("Deposit successful!");
+    System.out.println("Deposit successful!");
 }
 
 //Withdraw method
